@@ -9,19 +9,18 @@ A browsable store of data products by Eksoch Analytics: datasets, interactive da
 ## What's inside
 
 - 📊 **Datasets and dashboards**, including multi-dataset collections and interactive sales dashboards
-- - 🗄️ **SQL courses**
-  - - 📑 **Excel templates and research**
-    - - 🆓 **Free cheat sheets**
-      - - 🔍 **Search and category filters**, with a "free only" toggle
-        - - 📱 **Installable web app (PWA)**
-         
-          - ![SQL courses](screenshots/wide-2-sql.webp)
-         
-          - ## Built with
-         
-          - JavaScript, HTML and CSS · product catalogue in `data.json` · service worker · hosted on GitHub Pages
-         
-          - ---
+- 🗄️ **SQL courses**
+- 📑 **Excel templates and research**
+- 🆓 **Free cheat sheets**
+- 🔍 **Search and category filters**, with a "free only" toggle
+- 📱 **Installable web app (PWA)**
 
-          Part of [Eksoch Analytics](https://github.com/anayamanik34-art).
-          
+![SQL courses](screenshots/wide-2-sql.webp)
+
+## Built with
+
+JavaScript, HTML and CSS · product catalogue in `data.json` · service worker · hosted on GitHub Pages
+
+---
+
+Part of [Eksoch Analytics](https://github.com/anayamanik34-art).
