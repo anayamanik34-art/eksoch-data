@@ -24,3 +24,11 @@ JavaScript, HTML and CSS · product catalogue in `data.json` · service worker �
 ---
 
 Part of [Eksoch Analytics](https://github.com/anayamanik34-art).
+
+## Screenshots
+
+See the [catalogue overview](screenshots/wide-1-all.webp) and [SQL courses view](screenshots/wide-2-sql.webp).
+
+## Business value
+
+The store organizes learning products and reference materials in one searchable catalogue, helping visitors find an appropriate resource by topic and price.
