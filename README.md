@@ -32,3 +32,7 @@ See the [catalogue overview](screenshots/wide-1-all.webp) and [SQL courses view]
 ## Business value
 
 The store organizes learning products and reference materials in one searchable catalogue, helping visitors find an appropriate resource by topic and price.
+
+## Use the app
+
+Open the live store above in a browser. Use the browser's install option to add the PWA to a supported device.
